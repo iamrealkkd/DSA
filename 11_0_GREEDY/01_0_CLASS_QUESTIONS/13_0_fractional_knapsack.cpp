@@ -18,7 +18,7 @@ class Solution{
             double fraction = allowed / items[i].second;
 
             capacity -= allowed;
-            ans += items[i].first * fraction;
+            ans += items[i].first * fraction;   
         }
         return ans;
       }

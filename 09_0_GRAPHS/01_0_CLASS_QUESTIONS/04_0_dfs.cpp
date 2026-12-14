@@ -14,6 +14,13 @@ void dfs(int node,
             dfs(nbr, graph, n, visited);
         }
     }
+    // for (int i = 0; i < adj[node].size(); i++) {
+    //   int nbr = adj[node][i];
+
+    //   if (!visited[nbr]) {
+    //     solve(nbr, adj, n, visited);
+    //   }
+    // }
 }
 
 int main() {

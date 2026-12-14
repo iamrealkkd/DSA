@@ -23,6 +23,14 @@ void bfs(int source, unordered_map<int, vector<int>> graph, int n) {
                 q.push(nbr);
             }
         }
+
+        // for (int i = 0; i < adj[node].size(); i++) {
+        //   int nbr = adj[node][i];
+
+        //   if (!visited[nbr]) {
+        //     solve(nbr, adj, n, visited);
+        //   }
+        // }
     }
 }
 
